@@ -1,4 +1,4 @@
-# Hi there, I'm [Nama Kamu] 👋
+# Hi there, I'm Kaka Kendra Nugraha 👋
 
 **UI/UX Enthusiast & Aspiring Software Developer** yang fokus membangun antarmuka web yang bersih, intuitif, dan fungsional.
 
@@ -9,23 +9,7 @@
 - 🎨 Menyukai tata letak yang rapi dengan pendekatan grid sistem (8px), tipografi modern (*Inter*), dan ikonografi yang konsisten (*Lucide Icons*).
 - 🌱 Sedang mendalami integrasi antara **desain antarmuka (UI/UX)** dengan **implementasi kode frontend** yang responsif.
 - 💬 Tanyakan kepada saya tentang wireframing, perancangan spesifikasi fungsional perangkat lunak, atau *prototyping* di Figma.
-- 📫 Cara menghubungi saya: [Email Kamu] | [LinkedIn Kamu]
-
----
-
-### 🚀 Proyek Pilihan
-
-#### 1. **Remind Me** *(Web Application)*
-Aplikasi pengingat jadwal pelajaran berbasis web yang dikembangkan sebagai proyek Rekayasa Perangkat Lunak.
-- **Fitur Utama:** Penjadwalan notifikasi otomatis via Gmail, manajemen mata pelajaran, dan tampilan jadwal mingguan (*weekly timetable*).
-- **Peran:** Perancangan *wireframe* dan spesifikasi kebutuhan fungsional.
-
-#### 2. **Daily Journal & Mood Tracker Dashboard** *(UI/UX Design)*
-Antarmuka web *dashboard* utama dan formulir jurnal harian untuk memantau kesehatan mental serta kebiasaan tidur.
-- **Fitur Utama:** Visualisasi korelasi antara durasi tidur vs. *mood* harian dan formulir catatan harian yang bersih.
-- **Design System:** Palet warna utama `#5B8DEF`, font `Inter`, `Lucide Icons`, dan *8px spacing grid*.
-
----
+- 📫 Cara menghubungi saya: [Kenzoferdinan1@gmail.com] | [https://www.linkedin.com/in/kaka-kendra-nugraha/]
 
 ### 🛠️ Tools & Teknologi yang Digunakan
 
@@ -41,6 +25,4 @@ Antarmuka web *dashboard* utama dan formulir jurnal harian untuk memantau keseha
 ---
 
 ### 📊 Statistik GitHub
-*(Ganti `USERNAME_KAMU` dengan username GitHub aslimu)*
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=USERNAME_KAMU&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mokoi01&show_icons=true&theme=tokyonight&hide_border=true)
