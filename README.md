@@ -9,17 +9,17 @@
 - 🎨 Menyukai tata letak yang rapi dengan pendekatan grid sistem (8px), tipografi modern (*Inter*), dan ikonografi yang konsisten (*Lucide Icons*).
 - 🌱 Sedang mendalami integrasi antara **desain antarmuka (UI/UX)** dengan **implementasi kode frontend** yang responsif.
 - 💬 Tanyakan kepada saya tentang wireframing, perancangan spesifikasi fungsional perangkat lunak, atau *prototyping* di Figma.
-- 📫 Cara menghubungi saya: [Kenzoferdinan1@gmail.com] | [https://www.linkedin.com/in/kaka-kendra-nugraha/]
+- 📫 Cara menghubungi saya: Kenzoferdinan1@gmail.com | https://www.linkedin.com/in/kaka-kendra-nugraha/
 
-### 🛠️ Tools & Teknologi yang Digunakan
+### 🛠️ TECH STACK
 
-**Design & Prototyping:**
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-
-**Development (Sesuaikan dengan stack kamu):**
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+php
+react 
+blade
+mysql
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
